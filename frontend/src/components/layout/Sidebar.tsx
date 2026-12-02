@@ -139,8 +139,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
         })}
       </div>
 
-      {/* Sidebar Footer: Version & Auto-Update */}
-      {onOpenUpdater && (
+      {/* Sidebar Footer: shown only when an update is available */}
+      {onOpenUpdater && updateAvailableVersion && (
         <div className="flex shrink-0 items-center justify-between border-t border-zinc-800/80 bg-zinc-900/90 px-3.5 py-2.5">
           <button
             type="button"
